@@ -2,20 +2,8 @@ import { createBrowserRouter } from 'react-router-dom'
 import { LandingPage } from './components/Landing/LandingPage'
 import { TestFlow } from './components/TestFlow/TestFlow'
 import { ArchetypeResult } from './components/Result/ArchetypeResult'
-
-const ChatPage = () => (
-  <div style={{ padding: '2rem' }}>
-    <h1>Chat</h1>
-    <p>AI conversation — coming soon.</p>
-  </div>
-)
-
-const DebatePage = () => (
-  <div style={{ padding: '2rem' }}>
-    <h1>Debate</h1>
-    <p>Archetype debate arena — coming soon.</p>
-  </div>
-)
+import { ConflictView } from './components/Conflict/ConflictView'
+import { ChatView } from './components/Chat/ChatView'
 
 export const router = createBrowserRouter([
   {
@@ -32,10 +20,10 @@ export const router = createBrowserRouter([
   },
   {
     path: '/chat',
-    element: <ChatPage />,
+    element: <ChatView />,
   },
   {
     path: '/debate',
-    element: <DebatePage />,
+    element: <ConflictView />,
   },
 ])
