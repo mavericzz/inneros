@@ -263,6 +263,10 @@ interface TraitVector {
 - Secondary influence = second-closest if within 30% distance of primary
 - Output: `{ primary: ArchetypeId, secondary: ArchetypeId | null, traitVector: TraitVector }`
 
+**Reference vectors:** Each archetype has a canonical 5D reference vector defining its ideal trait profile. These are derived during implementation from the archetype definitions (e.g., Silent Strategist = high control, high structure, low speed, low emotion, moderate risk). Exact values are an implementation detail.
+
+**Question content:** The ~25 question pool is authored during implementation as a distinct task. The spec defines the structure and selection logic; question writing is content work.
+
 ### TraitVectorEngine
 
 Owns the canonical `TraitVector`. Updated by:
@@ -398,6 +402,8 @@ Three escalating layers. All use blurred content + teasing copy. No aggressive C
 - "Unlock your full profile"
 - "See why"
 
+**Payment scope:** V1 builds the tease UI only. CTAs are non-functional — they show the blurred content and styled unlock buttons but do not wire to any payment system. Payment integration (Stripe, etc.) is deferred to a future iteration.
+
 ## Viral Sharing
 
 Users share a **specific AI response**, not a result badge.
@@ -410,8 +416,8 @@ Users share a **specific AI response**, not a result badge.
 **Implementation:**
 - "Share this insight" button on any AI response (appears on hover/tap)
 - Copies formatted text to clipboard
-- Optional: generates a share card (archetype color header + response text + InnerOS branding)
-- Link back to app included
+- Share card generation is deferred — V1 is clipboard copy only
+- Link back to app included in copied text
 
 ## File Structure
 
