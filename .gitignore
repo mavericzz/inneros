@@ -21,3 +21,8 @@ dist/
 # Editor
 .vscode/
 .idea/
+
+# Claude / tooling metadata
+.superpowers/
+.firecrawl/
+.playwright-mcp/
