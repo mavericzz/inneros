@@ -1,12 +1,6 @@
 import { createBrowserRouter } from 'react-router-dom'
 import { LandingPage } from './components/Landing/LandingPage'
-
-const TestPage = () => (
-  <div style={{ padding: '2rem' }}>
-    <h1>Assessment</h1>
-    <p>Cognitive identity test — coming soon.</p>
-  </div>
-)
+import { TestFlow } from './components/TestFlow/TestFlow'
 
 const ResultPage = () => (
   <div style={{ padding: '2rem' }}>
@@ -36,7 +30,7 @@ export const router = createBrowserRouter([
   },
   {
     path: '/test',
-    element: <TestPage />,
+    element: <TestFlow />,
   },
   {
     path: '/result',
