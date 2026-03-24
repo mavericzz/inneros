@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react'
 import { ARCHETYPES } from '../../engines/archetypes'
 import type { Message } from '../../engines/types'
+import { ShareButton } from '../Share/ShareButton'
+import shareStyles from '../Share/Share.module.css'
 import styles from './Chat.module.css'
 
 interface MessageListProps {
@@ -17,9 +19,20 @@ export function MessageList({ messages, isLoading }: MessageListProps) {
 
   return (
     <div className={styles.messages}>
-      {messages.map(message => (
-        <MessageItem key={message.id} message={message} />
-      ))}
+      {messages.map((message, index) => {
+        // Find the most recent user message before this AI message
+        const precedingUserMessage = message.role === 'archetype'
+          ? [...messages].slice(0, index).reverse().find(m => m.role === 'user')
+          : null
+
+        return (
+          <MessageItem
+            key={message.id}
+            message={message}
+            precedingUserContent={precedingUserMessage?.content ?? ''}
+          />
+        )
+      })}
 
       {isLoading && (
         <div className={styles.loadingDots}>
@@ -36,9 +49,10 @@ export function MessageList({ messages, isLoading }: MessageListProps) {
 
 interface MessageItemProps {
   readonly message: Message
+  readonly precedingUserContent: string
 }
 
-function MessageItem({ message }: MessageItemProps) {
+function MessageItem({ message, precedingUserContent }: MessageItemProps) {
   if (message.role === 'user') {
     return (
       <div className={styles.userMessage}>
@@ -51,13 +65,22 @@ function MessageItem({ message }: MessageItemProps) {
   const labelColor = archetype?.color ?? 'rgba(26,26,46,0.4)'
 
   return (
-    <div className={styles.aiMessage}>
+    <div className={shareStyles.aiMessageWrapper}>
+      <div className={styles.aiMessage}>
+        {archetype && (
+          <div className={styles.aiLabel} style={{ color: labelColor }}>
+            {archetype.emoji} {archetype.name}
+          </div>
+        )}
+        {message.content}
+      </div>
       {archetype && (
-        <div className={styles.aiLabel} style={{ color: labelColor }}>
-          {archetype.emoji} {archetype.name}
-        </div>
+        <ShareButton
+          archetypeName={archetype.name}
+          userInput={precedingUserContent}
+          aiResponse={message.content}
+        />
       )}
-      {message.content}
     </div>
   )
 }
