@@ -1,21 +1,33 @@
-import { useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useUserProfile } from '../../hooks/useUserProfile'
+import { calculateDrift } from '../../engines/DriftEngine'
+import { DriftInterstitial } from '../DriftInterstitial/DriftInterstitial'
 import { ARCHETYPES } from '../../engines/archetypes'
 import styles from './LandingPage.module.css'
 
 export function LandingPage() {
   const navigate = useNavigate()
-  const { isReturningUser, isLoading } = useUserProfile()
+  const { profile, isLoading, isReturningUser } = useUserProfile()
+  const [showDrift, setShowDrift] = useState(false)
 
-  // Redirect returning users to chat
   useEffect(() => {
-    if (!isLoading && isReturningUser) {
+    if (isLoading || !isReturningUser || !profile) return
+
+    // Check for drift
+    const drift = calculateDrift(profile.originalTraitVector, profile.traitVector, profile.primaryArchetype)
+    if (drift.status !== 'stable' && drift.emergingArchetype) {
+      setShowDrift(true)
+    } else {
       navigate('/chat', { replace: true })
     }
-  }, [isLoading, isReturningUser, navigate])
+  }, [isLoading, isReturningUser, profile, navigate])
 
   if (isLoading) return null
+
+  if (showDrift && profile?.emergingArchetype) {
+    return <DriftInterstitial emergingArchetype={profile.emergingArchetype} />
+  }
 
   return (
     <div className={styles.container}>

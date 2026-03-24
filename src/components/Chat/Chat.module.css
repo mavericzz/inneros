@@ -90,7 +90,6 @@
   font-size: 15px;
   color: rgba(26, 26, 46, 0.6);
   line-height: 1.7;
-  margin-bottom: 20px;
 }
 
 .aiLabel {
@@ -181,4 +180,60 @@
 .footer {
   display: flex;
   justify-content: flex-end;
+}
+
+/* Monetization banner */
+.monetizationBanner {
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--color-bg);
+  margin-bottom: 16px;
+}
+
+.monetizationText {
+  font-size: 13px;
+  color: rgba(26, 26, 46, 0.5);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.monetizationInsight {
+  font-size: 13px;
+  color: rgba(26, 26, 46, 0.5);
+}
+
+.unlockLink {
+  color: #2d3a8c;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Drift indicator */
+.driftIndicator {
+  font-size: 12px;
+  color: rgba(26, 26, 46, 0.35);
+  margin-top: -16px;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+/* Drift paywall */
+.driftPaywall {
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--color-bg);
+  margin-bottom: 16px;
+}
+
+.driftPaywallText {
+  font-size: 13px;
+  color: rgba(26, 26, 46, 0.4);
+}
+
+.driftPaywallCta {
+  font-size: 12px;
+  color: #5B4BA8;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 4px;
 }

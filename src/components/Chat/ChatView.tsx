@@ -95,14 +95,54 @@ export function ChatView() {
     )
   }
 
+  const aiMessageCount = messages.filter(m => m.role === 'archetype').length
+
+  const dominantStyle = currentPersuasion
+    ? (Object.entries(currentPersuasion) as Array<[keyof PersuasionProfile, number]>)
+        .reduce((best, [key, val]) => (val > best.val ? { key, val } : best), {
+          key: 'logic' as keyof PersuasionProfile,
+          val: -Infinity,
+        }).key
+    : 'logic'
+
   return (
     <div className={styles.container}>
       <div className={styles.card}>
         <ArchetypeSwitcher activeId={activeArchetype} onSwitch={switchArchetype} />
 
+        {driftStatus && driftStatus.status !== 'stable' && (
+          <div className={styles.driftIndicator}>
+            Your pattern is shifting
+          </div>
+        )}
+
+        {driftStatus && driftStatus.status !== 'stable' && (
+          <div className={styles.driftPaywall}>
+            <div className={styles.driftPaywallText}>
+              Your pattern is shifting...
+            </div>
+            <div className={styles.driftPaywallCta}>
+              see the full evolution →
+            </div>
+          </div>
+        )}
+
         <ScenarioSelector onSelect={injectScenario} />
 
         <MessageList messages={messages} isLoading={isLoading} />
+
+        {aiMessageCount >= 3 && (
+          <div className={styles.monetizationBanner}>
+            <div className={styles.monetizationText}>
+              Full persuasion profile available
+            </div>
+            <div className={styles.monetizationInsight}>
+              You respond most to{' '}
+              <strong>{dominantStyle}</strong> framing —{' '}
+              <span className={styles.unlockLink}>unlock to see why</span>
+            </div>
+          </div>
+        )}
 
         <div className={styles.inputArea}>
           <textarea
