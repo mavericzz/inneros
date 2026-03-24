@@ -1,0 +1,193 @@
+<h2>InnerOS — User Flow</h2>
+<p class="subtitle">Complete screen-by-screen journey. Review each step.</p>
+
+<div style="max-width:900px;margin:0 auto;">
+
+  <!-- Flow diagram -->
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding:24px;background:rgba(255,255,255,0.02);border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+    <div style="padding:8px 16px;background:rgba(149,115,182,0.15);color:#9573B6;border-radius:4px;font-size:13px;font-weight:600;">Landing</div>
+    <div style="color:rgba(255,255,255,0.2);">→</div>
+    <div style="padding:8px 16px;background:rgba(255,255,255,0.04);color:rgba(237,237,237,0.7);border-radius:4px;font-size:13px;">Test (10Q)</div>
+    <div style="color:rgba(255,255,255,0.2);">→</div>
+    <div style="padding:8px 16px;background:rgba(255,255,255,0.04);color:rgba(237,237,237,0.7);border-radius:4px;font-size:13px;">Result Reveal</div>
+    <div style="color:rgba(255,255,255,0.2);">→</div>
+    <div style="padding:8px 16px;background:rgba(255,255,255,0.04);color:rgba(237,237,237,0.7);border-radius:4px;font-size:13px;">Chat + Scenarios</div>
+    <div style="color:rgba(255,255,255,0.2);">→</div>
+    <div style="padding:8px 16px;background:rgba(255,255,255,0.04);color:rgba(237,237,237,0.7);border-radius:4px;font-size:13px;">Conflict Debate</div>
+    <div style="color:rgba(255,255,255,0.2);">↻</div>
+    <div style="padding:8px 16px;background:rgba(255,255,255,0.04);color:rgba(237,237,237,0.7);border-radius:4px;font-size:13px;">Drift / Evolve</div>
+  </div>
+
+  <!-- Screen 1: Landing -->
+  <div style="margin-bottom:56px;">
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#9573B6;margin-bottom:12px;">Screen 1</div>
+    <h3 style="margin-bottom:16px;color:#EDEDED;">Landing</h3>
+
+    <div style="background:#0D0D0F;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:64px 48px;text-align:center;">
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:3px;color:rgba(237,237,237,0.3);margin-bottom:24px;">InnerOS</div>
+      <div style="font-family:'Space Grotesk',system-ui;font-size:42px;font-weight:700;color:#EDEDED;letter-spacing:-1px;line-height:1.1;margin-bottom:16px;">You already know how<br>you think you operate.</div>
+      <div style="font-size:16px;color:rgba(237,237,237,0.4);margin-bottom:48px;">This will show you how you actually do.</div>
+      <div style="display:inline-block;padding:12px 32px;background:rgba(149,115,182,0.12);border:1px solid rgba(149,115,182,0.25);color:#9573B6;border-radius:6px;font-size:14px;font-weight:500;cursor:pointer;">Begin</div>
+    </div>
+
+    <div style="margin-top:16px;font-size:13px;color:rgba(237,237,237,0.4);line-height:1.6;">
+      No navigation. No explanation. One CTA. The copy challenges, doesn't sell. Returning users skip this entirely — dropped into chat.
+    </div>
+  </div>
+
+  <!-- Screen 2: Test Question -->
+  <div style="margin-bottom:56px;">
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#9573B6;margin-bottom:12px;">Screen 2</div>
+    <h3 style="margin-bottom:16px;color:#EDEDED;">Test Flow (one question shown)</h3>
+
+    <div style="background:#0D0D0F;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:48px;position:relative;overflow:hidden;">
+      <!-- Progress line -->
+      <div style="position:absolute;top:0;left:0;width:40%;height:2px;background:#9573B6;"></div>
+
+      <div style="max-width:560px;margin:0 auto;">
+        <div style="font-size:11px;color:rgba(237,237,237,0.25);margin-bottom:32px;">4 of 10</div>
+        <div style="font-family:'Space Grotesk',system-ui;font-size:22px;font-weight:600;color:#EDEDED;line-height:1.4;margin-bottom:40px;">You're given a high-upside opportunity with unclear risks. You:</div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="padding:16px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:6px;color:rgba(237,237,237,0.7);font-size:15px;cursor:pointer;transition:all 0.15s;">Wait for more data before deciding</div>
+          <div style="padding:16px 20px;background:rgba(149,115,182,0.08);border:1px solid rgba(149,115,182,0.2);border-radius:6px;color:#EDEDED;font-size:15px;cursor:pointer;">Act immediately — the window matters</div>
+          <div style="padding:16px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:6px;color:rgba(237,237,237,0.7);font-size:15px;cursor:pointer;">Ask who else is involved first</div>
+          <div style="padding:16px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:6px;color:rgba(237,237,237,0.7);font-size:15px;cursor:pointer;">Build a controlled version to test</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:16px;font-size:13px;color:rgba(237,237,237,0.4);line-height:1.6;">
+      Thin progress line (not dots/steps). Question counter is minimal. No back button — decisions are final. Selected answer highlights with violet border, then auto-advances after 200ms.
+    </div>
+  </div>
+
+  <!-- Screen 3: Result Reveal -->
+  <div style="margin-bottom:56px;">
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#9573B6;margin-bottom:12px;">Screen 3</div>
+    <h3 style="margin-bottom:16px;color:#EDEDED;">Archetype Reveal</h3>
+
+    <div style="background:#0D0D0F;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:64px 48px;">
+      <div style="max-width:600px;margin:0 auto;">
+        <div style="font-family:'Space Grotesk',system-ui;font-size:48px;font-weight:700;color:#EDEDED;letter-spacing:-1.5px;margin-bottom:8px;">Silent Strategist</div>
+        <div style="font-size:15px;color:#9573B6;margin-bottom:32px;">with Risk Engine tendencies</div>
+        <div style="font-size:17px;color:rgba(237,237,237,0.6);line-height:1.6;margin-bottom:40px;">You delay action until variables feel controlled. That's not patience — it's fear of acting without certainty.</div>
+
+        <div style="display:flex;gap:24px;margin-bottom:40px;">
+          <div style="flex:1;padding:16px;background:rgba(255,255,255,0.02);border-radius:6px;">
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(237,237,237,0.3);margin-bottom:8px;">Strength</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.7);">Sees second-order consequences</div>
+          </div>
+          <div style="flex:1;padding:16px;background:rgba(255,255,255,0.02);border-radius:6px;">
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(237,237,237,0.3);margin-bottom:8px;">Blind Spot</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.7);">Misses opportunities by over-calculating</div>
+          </div>
+        </div>
+
+        <!-- Paywall tease -->
+        <div style="padding:20px;background:rgba(255,255,255,0.015);border-radius:6px;border:1px solid rgba(255,255,255,0.04);position:relative;overflow:hidden;">
+          <div style="filter:blur(4px);pointer-events:none;">
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(237,237,237,0.3);margin-bottom:8px;">Shadow Traits</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.5);">Your need for control masks a deeper pattern of avoidance that emerges under pressure...</div>
+          </div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+            <div style="font-size:13px;color:rgba(149,115,182,0.8);cursor:pointer;">See full pattern →</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:32px;">
+          <div style="padding:12px 24px;background:rgba(149,115,182,0.12);border:1px solid rgba(149,115,182,0.25);color:#9573B6;border-radius:6px;font-size:14px;cursor:pointer;">Talk to your archetype</div>
+          <div style="padding:12px 24px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.5);border-radius:6px;font-size:14px;cursor:pointer;">Challenge this</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:16px;font-size:13px;color:rgba(237,237,237,0.4);line-height:1.6;">
+      Name appears instantly (confrontational). Punch insight below. Two trait cards. Blurred "Shadow Traits" = first paywall tease. Two CTAs lead to chat.
+    </div>
+  </div>
+
+  <!-- Screen 4: Chat -->
+  <div style="margin-bottom:56px;">
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#9573B6;margin-bottom:12px;">Screen 4</div>
+    <h3 style="margin-bottom:16px;color:#EDEDED;">Chat + Scenarios</h3>
+
+    <div style="background:#0D0D0F;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:32px 48px;position:relative;">
+      <div style="max-width:560px;margin:0 auto;">
+        <!-- Archetype switcher -->
+        <div style="display:flex;gap:8px;margin-bottom:32px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,0.04);">
+          <div style="padding:6px 14px;background:rgba(149,115,182,0.12);border:1px solid rgba(149,115,182,0.2);color:#9573B6;border-radius:4px;font-size:12px;">Silent Strategist</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);color:rgba(237,237,237,0.3);border-radius:4px;font-size:12px;">Chaos Architect</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);color:rgba(237,237,237,0.3);border-radius:4px;font-size:12px;">Risk Engine</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);color:rgba(237,237,237,0.3);border-radius:4px;font-size:12px;">+3</div>
+        </div>
+
+        <!-- Scenario buttons -->
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;">
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.5);border-radius:4px;font-size:12px;cursor:pointer;">I missed an opportunity</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.5);border-radius:4px;font-size:12px;cursor:pointer;">I want to take a risk</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.5);border-radius:4px;font-size:12px;cursor:pointer;">I feel stuck</div>
+          <div style="padding:6px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.5);border-radius:4px;font-size:12px;cursor:pointer;">I don't trust someone</div>
+        </div>
+
+        <!-- Transcript -->
+        <div style="margin-bottom:24px;">
+          <div style="font-size:15px;color:#EDEDED;margin-bottom:20px;font-weight:500;">I feel stuck</div>
+          <div style="font-size:15px;color:rgba(237,237,237,0.55);line-height:1.7;">You're not stuck. You're delaying until the outcome feels predictable. That's control disguised as patience. The real issue is you don't trust yourself in unstable conditions. So you wait — and call it strategy.</div>
+        </div>
+
+        <div style="margin-bottom:24px;">
+          <div style="font-size:15px;color:#EDEDED;margin-bottom:20px;font-weight:500;">But what if I make the wrong move?</div>
+          <div style="font-size:15px;color:rgba(237,237,237,0.55);line-height:1.7;">You've already made it. Inaction is a position. You chose stasis and told yourself it was deliberation. The wrong move you're afraid of already happened while you were calculating.</div>
+        </div>
+
+        <!-- Input -->
+        <div style="padding:14px 18px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:6px;color:rgba(237,237,237,0.25);font-size:14px;">Say something...</div>
+      </div>
+
+      <!-- Compare button -->
+      <div style="position:absolute;bottom:32px;right:48px;">
+        <div style="padding:8px 16px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:rgba(237,237,237,0.4);border-radius:4px;font-size:12px;cursor:pointer;">Compare perspectives</div>
+      </div>
+    </div>
+
+    <div style="margin-top:16px;font-size:13px;color:rgba(237,237,237,0.4);line-height:1.6;">
+      Archetype switcher as pills at top. Scenario buttons inject into conversation. Transcript style — user text bright, archetype text muted. "Compare perspectives" triggers conflict/debate mode.
+    </div>
+  </div>
+
+  <!-- Screen 5: Conflict/Debate -->
+  <div style="margin-bottom:56px;">
+    <div style="font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#9573B6;margin-bottom:12px;">Screen 5</div>
+    <h3 style="margin-bottom:16px;color:#EDEDED;">Conflict Debate (AI vs AI)</h3>
+
+    <div style="background:#0D0D0F;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:48px;">
+      <div style="max-width:640px;margin:0 auto;">
+        <div style="font-size:13px;color:rgba(237,237,237,0.3);margin-bottom:8px;">You said:</div>
+        <div style="font-size:17px;color:#EDEDED;font-weight:500;margin-bottom:32px;">"I want to quit my job"</div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div style="padding:20px;background:rgba(255,255,255,0.02);border-left:2px solid rgba(149,115,182,0.4);border-radius:0 6px 6px 0;">
+            <div style="font-size:12px;font-weight:600;color:#9573B6;margin-bottom:8px;">Silent Strategist</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.6);line-height:1.6;">Leaving now sacrifices positional leverage. You haven't extracted the full value of your current position. Timing this wrong costs more than staying costs.</div>
+          </div>
+          <div style="padding:20px;background:rgba(255,255,255,0.02);border-left:2px solid rgba(217,169,78,0.4);border-radius:0 6px 6px 0;">
+            <div style="font-size:12px;font-weight:600;color:#D9A94E;margin-bottom:8px;">Risk Engine</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.6);line-height:1.6;">You're overvaluing stability. The discomfort you feel is the signal, not the noise. Every month you stay is a month of compounding opportunity cost.</div>
+          </div>
+          <div style="padding:20px;background:rgba(255,255,255,0.02);border-left:2px solid rgba(107,148,194,0.4);border-radius:0 6px 6px 0;">
+            <div style="font-size:12px;font-weight:600;color:#6B94C2;margin-bottom:8px;">Control Architect</div>
+            <div style="font-size:14px;color:rgba(237,237,237,0.6);line-height:1.6;">You don't have enough certainty yet. Build the exit path first. Quitting without a controlled transition is just reactive emotion pretending to be courage.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:24px;padding:12px 16px;background:rgba(255,255,255,0.015);border:1px solid rgba(255,255,255,0.04);border-radius:6px;font-size:12px;color:rgba(237,237,237,0.3);text-align:center;cursor:pointer;">Enable debate mode — let them challenge each other</div>
+      </div>
+    </div>
+
+    <div style="margin-top:16px;font-size:13px;color:rgba(237,237,237,0.4);line-height:1.6;">
+      Each archetype gets a distinct accent color for its left border. Stacked cards, not columns. Debate mode (second pass) adds critique responses below each card.
+    </div>
+  </div>
+
+</div>

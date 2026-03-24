@@ -45,7 +45,7 @@ export async function generatePerspectives(
 export async function generateDebate(
   provider: AIProvider,
   perspectives: ConflictPerspective[],
-  userInput: string,
+  _userInput: string,
   context: GenerationContext
 ): Promise<DebatePerspective[]> {
   const critiques = await Promise.all(

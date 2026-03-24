@@ -1,11 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { calculateDrift } from '../DriftEngine';
-import type { TraitVector, ArchetypeId } from '../types';
+import type { TraitVector } from '../types';
 
-// Reference vectors from archetypes.ts for convenience in tests
 const SILENT_STRATEGIST_VEC: TraitVector = { risk: -3, control: 8, emotion: -5, speed: -6, structure: 7 };
-const CHAOS_ARCHITECT_VEC: TraitVector = { risk: 7, control: -6, emotion: 3, speed: 8, structure: -7 };
-const RISK_ENGINE_VEC: TraitVector = { risk: 9, control: -3, emotion: 2, speed: 7, structure: -4 };
 const CONTROL_ARCHITECT_VEC: TraitVector = { risk: -6, control: 9, emotion: -3, speed: -4, structure: 6 };
 
 describe('calculateDrift', () => {

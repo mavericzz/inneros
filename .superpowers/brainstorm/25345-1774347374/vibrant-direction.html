@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InnerOS — Vibrant Direction</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#F5F0EB; color:#1A1A2E; font-family:'Inter',sans-serif; padding:40px 20px; }
+  .container { max-width:1000px; margin:0 auto; }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:700; letter-spacing:-0.5px; margin-bottom:8px; color:#1A1A2E; }
+  .subtitle { font-size:15px; color:rgba(26,26,46,0.5); margin-bottom:48px; }
+  .section-label { font-size:11px; text-transform:uppercase; letter-spacing:2px; font-weight:600; margin-bottom:12px; }
+  .note { font-size:13px; color:rgba(26,26,46,0.45); line-height:1.6; margin-top:16px; padding:16px; background:rgba(26,26,46,0.03); border-radius:12px; }
+
+  /* ARCHETYPE COLORS */
+  .c-strategist { --bg:#2D3A8C; --light:#E8EBFF; --mid:#6B7AE8; }
+  .c-chaos { --bg:#B8336A; --light:#FFE4EF; --mid:#E85B94; }
+  .c-emotional { --bg:#E07B39; --light:#FFF0E4; --mid:#F5A66E; }
+  .c-precision { --bg:#2A7B6F; --light:#E0F5F0; --mid:#5DC4B3; }
+  .c-risk { --bg:#C23838; --light:#FFE4E4; --mid:#E86B6B; }
+  .c-control { --bg:#5B4BA8; --light:#EEEBFF; --mid:#8B7DE0; }
+
+  /* ===== LANDING ===== */
+  .landing-mock {
+    background: linear-gradient(135deg, #2D3A8C 0%, #5B4BA8 40%, #B8336A 70%, #E07B39 100%);
+    border-radius:24px; padding:80px 56px; position:relative; overflow:hidden; margin-bottom:48px;
+  }
+  .landing-mock::before {
+    content:''; position:absolute; inset:0;
+    background: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(255,255,255,0.05) 0%, transparent 50%);
+  }
+  .landing-content { position:relative; z-index:1; text-align:center; }
+  .landing-logo { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.12); backdrop-filter:blur(10px); padding:8px 20px; border-radius:100px; font-size:13px; font-weight:600; color:#fff; letter-spacing:1px; margin-bottom:40px; }
+  .landing-logo .dot { width:8px; height:8px; border-radius:50%; background:#fff; }
+  .landing-h1 { font-family:'Space Grotesk',sans-serif; font-size:56px; font-weight:700; color:#fff; letter-spacing:-2px; line-height:1.05; margin-bottom:16px; }
+  .landing-sub { font-size:18px; color:rgba(255,255,255,0.65); margin-bottom:48px; max-width:440px; margin-left:auto; margin-right:auto; line-height:1.5; }
+  .landing-btn { display:inline-block; padding:16px 40px; background:#fff; color:#1A1A2E; border-radius:100px; font-size:16px; font-weight:600; letter-spacing:-0.2px; cursor:pointer; box-shadow:0 4px 24px rgba(0,0,0,0.15); }
+  .landing-chars { display:flex; justify-content:center; gap:12px; margin-top:48px; }
+  .char-bubble { width:56px; height:56px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:24px; border:3px solid rgba(255,255,255,0.3); background:rgba(255,255,255,0.1); backdrop-filter:blur(4px); }
+
+  /* ===== ARCHETYPE CARDS ===== */
+  .archetype-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:48px; }
+  .arch-card { border-radius:20px; padding:28px; position:relative; overflow:hidden; cursor:pointer; transition:transform 0.2s; }
+  .arch-card:hover { transform:translateY(-2px); }
+  .arch-card .icon { width:64px; height:64px; border-radius:16px; display:flex; align-items:center; justify-content:center; font-size:28px; margin-bottom:16px; background:rgba(255,255,255,0.2); }
+  .arch-card h3 { font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700; color:#fff; margin-bottom:6px; letter-spacing:-0.3px; }
+  .arch-card p { font-size:13px; color:rgba(255,255,255,0.7); line-height:1.5; }
+
+  /* ===== TEST QUESTION ===== */
+  .test-mock { background:#fff; border-radius:24px; padding:48px; margin-bottom:48px; box-shadow:0 2px 24px rgba(26,26,46,0.06); }
+  .test-progress { height:6px; background:rgba(26,26,46,0.06); border-radius:100px; margin-bottom:40px; overflow:hidden; }
+  .test-progress-fill { height:100%; width:40%; border-radius:100px; background:linear-gradient(90deg,#2D3A8C,#5B4BA8); }
+  .test-counter { font-size:13px; color:rgba(26,26,46,0.35); font-weight:500; margin-bottom:24px; }
+  .test-question { font-family:'Space Grotesk',sans-serif; font-size:24px; font-weight:600; color:#1A1A2E; line-height:1.4; margin-bottom:32px; letter-spacing:-0.5px; }
+  .test-options { display:flex; flex-direction:column; gap:12px; }
+  .test-opt { padding:18px 22px; border-radius:14px; border:2px solid rgba(26,26,46,0.08); font-size:15px; color:#1A1A2E; cursor:pointer; transition:all 0.15s; background:#fff; }
+  .test-opt:hover { border-color:rgba(45,58,140,0.2); background:rgba(45,58,140,0.03); }
+  .test-opt.selected { border-color:#2D3A8C; background:#E8EBFF; color:#2D3A8C; font-weight:500; }
+
+  /* ===== RESULT REVEAL ===== */
+  .result-mock { border-radius:24px; overflow:hidden; margin-bottom:48px; }
+  .result-header { background:#2D3A8C; padding:56px 48px; text-align:center; position:relative; overflow:hidden; }
+  .result-header::before { content:''; position:absolute; inset:0; background:radial-gradient(circle at 50% 0%, rgba(255,255,255,0.1) 0%, transparent 60%); }
+  .result-header .char { width:96px; height:96px; border-radius:50%; background:rgba(255,255,255,0.15); display:flex; align-items:center; justify-content:center; font-size:48px; margin:0 auto 24px; border:4px solid rgba(255,255,255,0.2); position:relative; }
+  .result-header h2 { font-family:'Space Grotesk',sans-serif; font-size:40px; font-weight:700; color:#fff; letter-spacing:-1.5px; margin-bottom:8px; position:relative; }
+  .result-header .secondary { font-size:14px; color:rgba(255,255,255,0.5); font-weight:500; position:relative; margin-bottom:16px; }
+  .result-header .insight { font-size:16px; color:rgba(255,255,255,0.7); max-width:440px; margin:0 auto; line-height:1.6; position:relative; }
+  .result-body { background:#fff; padding:40px 48px; }
+  .trait-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:24px; }
+  .trait-card { padding:20px; border-radius:14px; background:#F5F0EB; }
+  .trait-card .label { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; font-weight:600; margin-bottom:8px; }
+  .trait-card .label.strength { color:#2A7B6F; }
+  .trait-card .label.blind { color:#C23838; }
+  .trait-card .value { font-size:14px; color:#1A1A2E; line-height:1.5; }
+  .result-ctas { display:flex; gap:12px; margin-top:24px; }
+  .result-cta { padding:14px 28px; border-radius:100px; font-size:14px; font-weight:600; cursor:pointer; }
+  .result-cta.primary { background:#2D3A8C; color:#fff; }
+  .result-cta.secondary { background:transparent; border:2px solid rgba(26,26,46,0.12); color:#1A1A2E; }
+
+  /* ===== BLURRED PAYWALL ===== */
+  .paywall-tease { padding:20px; border-radius:14px; background:#F5F0EB; position:relative; overflow:hidden; margin-top:16px; }
+  .paywall-tease .blur { filter:blur(5px); pointer-events:none; }
+  .paywall-tease .unlock { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
+  .paywall-tease .unlock span { background:#fff; padding:10px 24px; border-radius:100px; font-size:13px; font-weight:600; color:#5B4BA8; box-shadow:0 2px 12px rgba(0,0,0,0.08); cursor:pointer; }
+
+  /* ===== CHAT ===== */
+  .chat-mock { background:#fff; border-radius:24px; padding:32px 40px; margin-bottom:48px; box-shadow:0 2px 24px rgba(26,26,46,0.06); }
+  .chat-switcher { display:flex; gap:8px; margin-bottom:24px; padding-bottom:16px; border-bottom:2px solid rgba(26,26,46,0.04); overflow-x:auto; }
+  .chat-pill { padding:8px 16px; border-radius:100px; font-size:12px; font-weight:600; cursor:pointer; white-space:nowrap; }
+  .chat-pill.active { background:#2D3A8C; color:#fff; }
+  .chat-pill:not(.active) { background:rgba(26,26,46,0.05); color:rgba(26,26,46,0.5); }
+  .scenarios { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:24px; }
+  .scenario-btn { padding:8px 16px; border-radius:100px; font-size:12px; background:rgba(45,58,140,0.06); color:#2D3A8C; font-weight:500; cursor:pointer; border:1px solid rgba(45,58,140,0.1); }
+  .chat-msg { margin-bottom:20px; }
+  .chat-msg.user { font-size:15px; color:#1A1A2E; font-weight:500; }
+  .chat-msg.ai { font-size:15px; color:rgba(26,26,46,0.6); line-height:1.7; }
+  .chat-input { padding:16px 20px; border-radius:14px; background:#F5F0EB; font-size:14px; color:rgba(26,26,46,0.3); }
+
+  /* ===== CONFLICT/DEBATE ===== */
+  .debate-mock { background:#fff; border-radius:24px; padding:40px; margin-bottom:48px; box-shadow:0 2px 24px rgba(26,26,46,0.06); }
+  .debate-prompt { font-family:'Space Grotesk',sans-serif; font-size:20px; font-weight:600; color:#1A1A2E; margin-bottom:28px; letter-spacing:-0.3px; }
+  .debate-prompt span { color:rgba(26,26,46,0.35); font-size:13px; font-weight:400; display:block; margin-bottom:4px; font-family:'Inter',sans-serif; letter-spacing:0; }
+  .debate-cards { display:flex; flex-direction:column; gap:16px; }
+  .debate-card { padding:24px; border-radius:16px; border-left:4px solid; }
+  .debate-card .name { font-size:13px; font-weight:700; margin-bottom:8px; }
+  .debate-card .resp { font-size:14px; line-height:1.7; opacity:0.7; }
+  .debate-card.strat { background:rgba(45,58,140,0.04); border-color:#2D3A8C; }
+  .debate-card.strat .name { color:#2D3A8C; }
+  .debate-card.risk { background:rgba(194,56,56,0.04); border-color:#C23838; }
+  .debate-card.risk .name { color:#C23838; }
+  .debate-card.control { background:rgba(91,75,168,0.04); border-color:#5B4BA8; }
+  .debate-card.control .name { color:#5B4BA8; }
+  .debate-toggle { display:inline-block; margin-top:20px; padding:12px 28px; border-radius:100px; background:rgba(26,26,46,0.04); font-size:13px; font-weight:500; color:rgba(26,26,46,0.5); cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>InnerOS — Vibrant Direction</h1>
+  <p class="subtitle">Colorful, character-driven, playful but psychologically sharp. Inspired by TypeQuest energy.</p>
+
+  <!-- ===== LANDING ===== -->
+  <div class="section-label" style="color:#2D3A8C;">Screen 1 — Landing</div>
+  <div class="landing-mock">
+    <div class="landing-content">
+      <div class="landing-logo"><span class="dot"></span> InnerOS</div>
+      <div class="landing-h1">Discover your<br>operating system</div>
+      <div class="landing-sub">Six cognitive archetypes. One is running your decisions. Find out which one — and talk to it.</div>
+      <div class="landing-btn">Begin the test</div>
+      <div class="landing-chars">
+        <div class="char-bubble">🧊</div>
+        <div class="char-bubble">🔥</div>
+        <div class="char-bubble">🌊</div>
+        <div class="char-bubble">⚙️</div>
+        <div class="char-bubble">⚡</div>
+        <div class="char-bubble">🏛️</div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Gradient background using all 6 archetype colors. Character bubbles hint at what's coming. Copy is inviting but still psychologically sharp. White pill CTA with strong shadow.</div>
+
+  <!-- ===== ARCHETYPE CARDS ===== -->
+  <div class="section-label" style="color:#B8336A;">The 6 Archetypes — Color System</div>
+  <div class="archetype-grid">
+    <div class="arch-card" style="background:#2D3A8C;">
+      <div class="icon">🧊</div>
+      <h3>Silent Strategist</h3>
+      <p>Timing beats action. Sees what others miss.</p>
+    </div>
+    <div class="arch-card" style="background:#B8336A;">
+      <div class="icon">🔥</div>
+      <h3>Chaos Architect</h3>
+      <p>Disruption creates advantage. Thrives in uncertainty.</p>
+    </div>
+    <div class="arch-card" style="background:#E07B39;">
+      <div class="icon">🌊</div>
+      <h3>Emotional Operator</h3>
+      <p>People are the system. Reads rooms instantly.</p>
+    </div>
+    <div class="arch-card" style="background:#2A7B6F;">
+      <div class="icon">⚙️</div>
+      <h3>Precision Builder</h3>
+      <p>Excellence is engineered. Executes flawlessly.</p>
+    </div>
+    <div class="arch-card" style="background:#C23838;">
+      <div class="icon">⚡</div>
+      <h3>Risk Engine</h3>
+      <p>Leverage comes from bold moves. Acts first.</p>
+    </div>
+    <div class="arch-card" style="background:#5B4BA8;">
+      <div class="icon">🏛️</div>
+      <h3>Control Architect</h3>
+      <p>Control creates safety. Builds stable systems.</p>
+    </div>
+  </div>
+  <div class="note">Each archetype owns a bold color. Emoji as placeholder for illustrated characters — in production these would be custom SVG illustrations or stylized icons. Colors carry through the entire experience.</div>
+
+  <!-- ===== TEST ===== -->
+  <div class="section-label" style="color:#5B4BA8;">Screen 2 — Test Flow</div>
+  <div class="test-mock">
+    <div class="test-progress"><div class="test-progress-fill"></div></div>
+    <div class="test-counter">4 of 10</div>
+    <div class="test-question">You're given a high-upside opportunity with unclear risks. You:</div>
+    <div class="test-options">
+      <div class="test-opt">Wait for more data before deciding</div>
+      <div class="test-opt selected">Act immediately — the window matters</div>
+      <div class="test-opt">Ask who else is involved first</div>
+      <div class="test-opt">Build a controlled version to test</div>
+    </div>
+  </div>
+  <div class="note">Clean white card. Gradient progress bar using archetype colors. Rounded corners, soft shadows. Selected state uses archetype blue with light tint. Warm cream background peeks through.</div>
+
+  <!-- ===== RESULT ===== -->
+  <div class="section-label" style="color:#2D3A8C;">Screen 3 — Archetype Reveal</div>
+  <div class="result-mock">
+    <div class="result-header">
+      <div class="char">🧊</div>
+      <h2>Silent Strategist</h2>
+      <div class="secondary">with Risk Engine tendencies</div>
+      <div class="insight">You delay action until variables feel controlled. That's not patience — it's fear of acting without certainty.</div>
+    </div>
+    <div class="result-body">
+      <div class="trait-grid">
+        <div class="trait-card">
+          <div class="label strength">Strength</div>
+          <div class="value">Sees second-order consequences others miss entirely</div>
+        </div>
+        <div class="trait-card">
+          <div class="label blind">Blind Spot</div>
+          <div class="value">Misses opportunities by over-calculating every variable</div>
+        </div>
+      </div>
+
+      <div class="paywall-tease">
+        <div class="blur">
+          <div class="label" style="font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:600;color:#5B4BA8;margin-bottom:8px;">Shadow Traits</div>
+          <div style="font-size:14px;color:rgba(26,26,46,0.6);line-height:1.6;">Your need for control masks a deeper avoidance pattern that surfaces under pressure...</div>
+        </div>
+        <div class="unlock"><span>See full pattern →</span></div>
+      </div>
+
+      <div class="result-ctas">
+        <div class="result-cta primary">Talk to your archetype</div>
+        <div class="result-cta secondary">Challenge this</div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Header uses archetype's color. Large character icon. Blunt insight text. Trait cards on warm cream. Blurred paywall tease. Pill-shaped CTAs — primary in archetype color.</div>
+
+  <!-- ===== CHAT ===== -->
+  <div class="section-label" style="color:#E07B39;">Screen 4 — Chat + Scenarios</div>
+  <div class="chat-mock">
+    <div class="chat-switcher">
+      <div class="chat-pill active">🧊 Silent Strategist</div>
+      <div class="chat-pill">🔥 Chaos Architect</div>
+      <div class="chat-pill">⚡ Risk Engine</div>
+      <div class="chat-pill">+3 more</div>
+    </div>
+    <div class="scenarios">
+      <div class="scenario-btn">I missed an opportunity</div>
+      <div class="scenario-btn">I want to take a risk</div>
+      <div class="scenario-btn">I feel stuck</div>
+      <div class="scenario-btn">I don't trust someone</div>
+    </div>
+    <div class="chat-msg user">I feel stuck</div>
+    <div class="chat-msg ai">You're not stuck. You're delaying until the outcome feels predictable. That's control disguised as patience. The real issue is you don't trust yourself in unstable conditions. So you wait — and call it strategy.</div>
+    <div class="chat-msg user">But what if I make the wrong move?</div>
+    <div class="chat-msg ai">You've already made it. Inaction is a position. You chose stasis and told yourself it was deliberation. The wrong move you're afraid of already happened while you were calculating.</div>
+    <div style="margin-top:20px;">
+      <div class="chat-input">Say something...</div>
+    </div>
+  </div>
+  <div class="note">White card on cream background. Colorful archetype pills as switcher. Scenario buttons in archetype tint. Transcript style — user text dark/bold, AI text lighter. Still sharp responses, not softened by the colorful design.</div>
+
+  <!-- ===== DEBATE ===== -->
+  <div class="section-label" style="color:#C23838;">Screen 5 — Conflict Debate</div>
+  <div class="debate-mock">
+    <div class="debate-prompt">
+      <span>You said:</span>
+      "I want to quit my job"
+    </div>
+    <div class="debate-cards">
+      <div class="debate-card strat">
+        <div class="name">🧊 Silent Strategist</div>
+        <div class="resp">Leaving now sacrifices positional leverage. You haven't extracted the full value of your current position. Timing this wrong costs more than staying costs.</div>
+      </div>
+      <div class="debate-card risk">
+        <div class="name">⚡ Risk Engine</div>
+        <div class="resp">You're overvaluing stability. The discomfort you feel is the signal, not the noise. Every month you stay is a month of compounding opportunity cost.</div>
+      </div>
+      <div class="debate-card control">
+        <div class="name">🏛️ Control Architect</div>
+        <div class="resp">You don't have enough certainty yet. Build the exit path first. Quitting without a controlled transition is just reactive emotion pretending to be courage.</div>
+      </div>
+    </div>
+    <div class="debate-toggle">Let them challenge each other →</div>
+  </div>
+  <div class="note">Each response card uses its archetype's color as left border and subtle background tint. Color-coded names. Debate toggle at bottom. The colors make the contrast between perspectives feel alive.</div>
+
+</div>
+</body>
+</html>

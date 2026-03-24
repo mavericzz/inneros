@@ -1,0 +1,281 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]: Get 20% (up to $100) off your first payment for design and development services on Dribbble! Use code WELCOME20 🎉
+      - link "Get Started" [ref=e6] [cursor=pointer]:
+        - /url: https://dribbble.com/instantmatch
+    - button "close" [ref=e7] [cursor=pointer]:
+      - img [ref=e8]
+  - generic [ref=e11]:
+    - button "Toggle mobile menu" [ref=e12] [cursor=pointer]
+    - link "Back to home page" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - 'img "Dribbble: the community for graphic design" [ref=e17]'
+    - generic [ref=e20]:
+      - combobox "Submit" [ref=e22]:
+        - search [ref=e23]:
+          - searchbox "Submit" [ref=e25]
+      - generic "Change search type" [ref=e26]:
+        - generic:
+          - generic:
+            - button "Shots" [ref=e27] [cursor=pointer]:
+              - generic [ref=e28]: Shots
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Shots
+                  - generic: Designers
+                  - generic: Services
+      - button "Search" [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+    - generic [ref=e32]:
+      - link "Sign up" [ref=e33] [cursor=pointer]:
+        - /url: /signups/new
+      - link "Log in" [ref=e34] [cursor=pointer]:
+        - /url: /session/new
+  - main [ref=e37]:
+    - generic [ref=e39]:
+      - generic [ref=e41]:
+        - 'heading "TypeQuest : Personality Test - Character Design" [level=1] [ref=e44]'
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - link "SlabPixel Designer" [ref=e48] [cursor=pointer]:
+              - /url: /slabpixeldesign
+              - generic [ref=e49]:
+                - img "SlabPixel Designer" [ref=e50]
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Online
+            - generic [ref=e52]:
+              - generic [ref=e54]:
+                - link "SlabPixel Designer" [ref=e55] [cursor=pointer]:
+                  - /url: /slabpixeldesign
+                - text: for
+                - link "SlabPixel" [ref=e56] [cursor=pointer]:
+                  - /url: /slabpixel
+              - generic [ref=e57]:
+                - button "Available for work" [ref=e58] [cursor=pointer]
+                - link "Follow" [ref=e60] [cursor=pointer]:
+                  - /url: /slabpixeldesign/followers
+          - generic [ref=e61]:
+            - button [ref=e63] [cursor=pointer]:
+              - img [ref=e64]
+            - listitem [ref=e66]:
+              - link "Save shot" [ref=e67] [cursor=pointer]:
+                - /url: /signups/new
+                - img [ref=e68]
+            - link "Get in touch" [ref=e70] [cursor=pointer]:
+              - /url: /signups/new
+              - generic [ref=e71]: Get in touch
+        - generic [ref=e72]:
+          - generic [ref=e79]:
+            - button "Pause" [ref=e80] [cursor=pointer]:
+              - img [ref=e81]
+            - button "Unmute" [ref=e83] [cursor=pointer]:
+              - img [ref=e84]
+          - generic [ref=e90]:
+            - paragraph [ref=e91]: Unlock your benefit to execute all your creative works with our best in-house designer, by simple subscribe!
+            - paragraph [ref=e92]
+            - paragraph [ref=e93]
+        - generic [ref=e94]:
+          - link [ref=e95] [cursor=pointer]:
+            - /url: /shots/24460655-TypeQuest-Personality-Test-Visual-Identity
+            - img [ref=e96]
+          - generic [ref=e97]:
+            - generic [ref=e98]: Rebound of
+            - 'link "TypeQuest : Personality Test - Visual Identity" [ref=e100] [cursor=pointer]':
+              - /url: /shots/24460655-TypeQuest-Personality-Test-Visual-Identity
+            - generic [ref=e101]:
+              - text: By
+              - link "SlabPixel Designer" [ref=e102] [cursor=pointer]:
+                - /url: /slabpixeldesign
+        - generic [ref=e103]:
+          - link "SlabPixel" [ref=e106] [cursor=pointer]:
+            - /url: /slabpixel
+            - generic [ref=e107]:
+              - img "SlabPixel" [ref=e108]
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Online
+          - link "SlabPixel" [ref=e110] [cursor=pointer]:
+            - /url: /slabpixel
+          - generic [ref=e111]: Efficient and High-Performing Team to Execute All The Work
+          - link "Get in touch" [ref=e113] [cursor=pointer]:
+            - /url: /signups/new
+            - generic [ref=e114]: Get in touch
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - heading "More by SlabPixel" [level=4] [ref=e117]
+            - link "View profile" [ref=e118] [cursor=pointer]:
+              - /url: /slabpixel
+          - generic [ref=e119]:
+            - listitem [ref=e121]
+            - listitem [ref=e123]
+            - listitem [ref=e125]
+            - listitem [ref=e127]
+      - generic [ref=e133]:
+        - button "View comments 22" [ref=e134] [cursor=pointer]:
+          - img [ref=e135]
+          - generic: View comments
+          - generic [ref=e137]: "22"
+        - button "Share actions" [ref=e138] [cursor=pointer]:
+          - img [ref=e139]
+          - generic: Share actions
+        - button "Detail actions" [ref=e141] [cursor=pointer]:
+          - img [ref=e142]
+          - generic: Detail actions
+  - contentinfo [ref=e145]:
+    - generic [ref=e148]:
+      - link "Animation Animation" [ref=e149] [cursor=pointer]:
+        - /url: /shots/popular/animation
+        - img "Animation" [ref=e152]
+        - generic [ref=e153]: Animation
+      - link "Typography Typography" [ref=e154] [cursor=pointer]:
+        - /url: /shots/popular/typography
+        - img "Typography" [ref=e157]
+        - generic [ref=e158]: Typography
+      - link "Web Design Web Design" [ref=e159] [cursor=pointer]:
+        - /url: /shots/popular/web-design
+        - img "Web Design" [ref=e162]
+        - generic [ref=e163]: Web Design
+      - link "Illustration Illustration" [ref=e164] [cursor=pointer]:
+        - /url: /shots/popular/illustration
+        - img "Illustration" [ref=e167]
+        - generic [ref=e168]: Illustration
+      - link "Mobile Mobile" [ref=e169] [cursor=pointer]:
+        - /url: /shots/popular/mobile
+        - img "Mobile" [ref=e172]
+        - generic [ref=e173]: Mobile
+      - link "Product Design Product Design" [ref=e174] [cursor=pointer]:
+        - /url: /shots/popular/product-design
+        - img "Product Design" [ref=e177]
+        - generic [ref=e178]: Product Design
+      - link "Print Print" [ref=e179] [cursor=pointer]:
+        - /url: /shots/popular/print
+        - img "Print" [ref=e182]
+        - generic [ref=e183]: Print
+      - link "Branding Branding" [ref=e184] [cursor=pointer]:
+        - /url: /shots/popular/branding
+        - img "Branding" [ref=e187]
+        - generic [ref=e188]: Branding
+      - link "Animation Animation" [ref=e189] [cursor=pointer]:
+        - /url: /shots/popular/animation
+        - img "Animation" [ref=e192]
+        - generic [ref=e193]: Animation
+      - link "Typography Typography" [ref=e194] [cursor=pointer]:
+        - /url: /shots/popular/typography
+        - img "Typography" [ref=e197]
+        - generic [ref=e198]: Typography
+      - link "Web Design Web Design" [ref=e199] [cursor=pointer]:
+        - /url: /shots/popular/web-design
+        - img "Web Design" [ref=e202]
+        - generic [ref=e203]: Web Design
+      - link "Illustration Illustration" [ref=e204] [cursor=pointer]:
+        - /url: /shots/popular/illustration
+        - img "Illustration" [ref=e207]
+        - generic [ref=e208]: Illustration
+      - link "Mobile Mobile" [ref=e209] [cursor=pointer]:
+        - /url: /shots/popular/mobile
+        - img "Mobile" [ref=e212]
+        - generic [ref=e213]: Mobile
+      - link "Product Design Product Design" [ref=e214] [cursor=pointer]:
+        - /url: /shots/popular/product-design
+        - img "Product Design" [ref=e217]
+        - generic [ref=e218]: Product Design
+      - link "Print Print" [ref=e219] [cursor=pointer]:
+        - /url: /shots/popular/print
+        - img "Print" [ref=e222]
+        - generic [ref=e223]: Print
+      - link "Branding Branding" [ref=e224] [cursor=pointer]:
+        - /url: /shots/popular/branding
+        - img "Branding" [ref=e227]
+        - generic [ref=e228]: Branding
+    - generic [ref=e229]:
+      - generic [ref=e230]:
+        - 'link "Dribbble: the community for graphic design Back to home page" [ref=e231] [cursor=pointer]':
+          - /url: /
+          - 'img "Dribbble: the community for graphic design" [ref=e232]'
+          - generic: Back to home page
+        - list [ref=e234]:
+          - listitem [ref=e235]:
+            - link "For designers" [ref=e236] [cursor=pointer]:
+              - /url: /for-designers
+          - listitem [ref=e237]:
+            - link "Hire talent" [ref=e238] [cursor=pointer]:
+              - /url: /hiring
+          - listitem [ref=e239]:
+            - link "Inspiration" [ref=e240] [cursor=pointer]:
+              - /url: /shots/popular
+          - listitem [ref=e241]:
+            - link "Advertising" [ref=e242] [cursor=pointer]:
+              - /url: /advertise
+          - listitem [ref=e243]:
+            - link "Blog" [ref=e244] [cursor=pointer]:
+              - /url: /stories
+          - listitem [ref=e245]:
+            - link "About" [ref=e246] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e247]:
+            - link "Careers" [ref=e248] [cursor=pointer]:
+              - /url: /careers
+          - listitem [ref=e249]:
+            - link "Support" [ref=e250] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=e251]:
+          - link "X" [ref=e252] [cursor=pointer]:
+            - /url: http://x.com/dribbble
+            - img [ref=e253]
+            - generic: X
+          - link "Facebook" [ref=e255] [cursor=pointer]:
+            - /url: http://facebook.com/dribbble
+            - img [ref=e256]
+            - generic: Facebook
+          - link "Instagram" [ref=e258] [cursor=pointer]:
+            - /url: http://instagram.com/dribbble
+            - img [ref=e259]
+            - generic: Instagram
+          - link "Pinterest" [ref=e261] [cursor=pointer]:
+            - /url: http://www.pinterest.com/dribbble/
+            - img [ref=e262]
+            - generic: Pinterest
+      - generic [ref=e264]:
+        - list [ref=e265]:
+          - listitem [ref=e266]: © 2026 Dribbble
+          - listitem [ref=e267]:
+            - link "Terms" [ref=e268] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e269]:
+            - link "Privacy" [ref=e270] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=e271]:
+            - link "Cookies" [ref=e272] [cursor=pointer]:
+              - /url: /cookie-policy
+        - list [ref=e273]:
+          - listitem [ref=e274]:
+            - link "Jobs" [ref=e275] [cursor=pointer]:
+              - /url: /directories/jobs
+          - listitem [ref=e276]:
+            - link "Designers" [ref=e277] [cursor=pointer]:
+              - /url: /directories/designers
+          - listitem [ref=e278]:
+            - link "Freelancers" [ref=e279] [cursor=pointer]:
+              - /url: /directories/freelance-designers
+          - listitem [ref=e280]:
+            - link "Tags" [ref=e281] [cursor=pointer]:
+              - /url: /tags
+          - listitem [ref=e282]:
+            - link "Places" [ref=e283] [cursor=pointer]:
+              - /url: /places
+          - listitem [ref=e284]:
+            - link "Resources" [ref=e285] [cursor=pointer]:
+              - /url: /resources
+  - generic:
+    - link "close":
+      - /url: "#"
+      - img
+  - iframe [ref=e286]:
+    

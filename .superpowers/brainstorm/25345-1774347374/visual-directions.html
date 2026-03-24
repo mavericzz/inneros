@@ -1,0 +1,126 @@
+<h2>Visual Direction</h2>
+<p class="subtitle">Same content, three different design systems. Which feels right?</p>
+
+<div style="max-width:1000px;margin:0 auto;">
+
+  <!-- Direction A: Stark Minimal -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)" style="margin-bottom:40px;">
+    <div class="card-image" style="background:#08080A;padding:0;overflow:hidden;">
+      <div style="padding:80px 56px;position:relative;">
+        <!-- Subtle grid texture -->
+        <div style="position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,0.015) 1px, transparent 1px);background-size:24px 24px;"></div>
+
+        <div style="position:relative;z-index:1;">
+          <div style="font-size:10px;text-transform:uppercase;letter-spacing:4px;color:rgba(237,237,237,0.2);margin-bottom:40px;font-weight:500;">InnerOS</div>
+          <div style="font-family:'Space Grotesk',system-ui;font-size:52px;font-weight:700;color:#F0F0F0;letter-spacing:-2px;line-height:1.0;margin-bottom:20px;">Silent<br>Strategist</div>
+          <div style="width:40px;height:1px;background:rgba(149,115,182,0.5);margin-bottom:20px;"></div>
+          <div style="font-size:15px;color:rgba(237,237,237,0.35);line-height:1.7;max-width:400px;font-weight:300;">You delay action until variables feel controlled. That's not patience — it's fear of acting without certainty.</div>
+
+          <div style="display:flex;gap:32px;margin-top:48px;">
+            <div>
+              <div style="font-size:9px;text-transform:uppercase;letter-spacing:2px;color:rgba(149,115,182,0.5);margin-bottom:8px;font-weight:600;">Strength</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.5);font-weight:400;">Second-order thinking</div>
+            </div>
+            <div>
+              <div style="font-size:9px;text-transform:uppercase;letter-spacing:2px;color:rgba(149,115,182,0.5);margin-bottom:8px;font-weight:600;">Blind Spot</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.5);font-weight:400;">Over-calculation paralysis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat preview -->
+      <div style="border-top:1px solid rgba(255,255,255,0.03);padding:32px 56px;">
+        <div style="font-size:14px;color:rgba(237,237,237,0.8);margin-bottom:16px;letter-spacing:-0.2px;">I feel stuck</div>
+        <div style="font-size:14px;color:rgba(237,237,237,0.3);line-height:1.7;letter-spacing:-0.1px;">You're not stuck. You're delaying until the outcome feels predictable. That's control disguised as patience.</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Stark Minimal</h3>
+      <p>Near-black background (#08080A). Extreme whitespace. Dot grid texture. Ultra-thin accent lines. Very high contrast hierarchy — few elements, each one deliberate. Inspired by: Stripe press, Monaspace, high-end editorial.</p>
+    </div>
+  </div>
+
+  <!-- Direction B: Warm Depth -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)" style="margin-bottom:40px;">
+    <div class="card-image" style="background:#0C0B10;padding:0;overflow:hidden;">
+      <div style="padding:80px 56px;position:relative;">
+        <!-- Warm subtle glow -->
+        <div style="position:absolute;top:-40px;right:-40px;width:300px;height:300px;background:radial-gradient(circle,rgba(149,115,182,0.04) 0%,transparent 70%);"></div>
+        <div style="position:absolute;bottom:-60px;left:-20px;width:200px;height:200px;background:radial-gradient(circle,rgba(149,115,182,0.03) 0%,transparent 70%);"></div>
+
+        <div style="position:relative;z-index:1;">
+          <div style="display:inline-block;padding:4px 10px;border:1px solid rgba(149,115,182,0.15);border-radius:100px;font-size:10px;text-transform:uppercase;letter-spacing:3px;color:rgba(149,115,182,0.6);margin-bottom:40px;">InnerOS</div>
+          <div style="font-family:'Space Grotesk',system-ui;font-size:46px;font-weight:700;color:#EDEDED;letter-spacing:-1.5px;line-height:1.05;margin-bottom:12px;">Silent Strategist</div>
+          <div style="font-size:13px;color:rgba(149,115,182,0.6);margin-bottom:24px;font-weight:500;">with Risk Engine tendencies</div>
+          <div style="font-size:16px;color:rgba(237,237,237,0.4);line-height:1.7;max-width:420px;">You delay action until variables feel controlled. That's not patience — it's fear of acting without certainty.</div>
+
+          <div style="display:flex;gap:12px;margin-top:40px;">
+            <div style="flex:1;padding:20px;background:rgba(149,115,182,0.04);border:1px solid rgba(149,115,182,0.08);border-radius:10px;">
+              <div style="font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(149,115,182,0.5);margin-bottom:10px;">Strength</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.55);">Sees second-order consequences</div>
+            </div>
+            <div style="flex:1;padding:20px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);border-radius:10px;">
+              <div style="font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(237,237,237,0.25);margin-bottom:10px;">Blind Spot</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.55);">Over-calculation paralysis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat preview -->
+      <div style="border-top:1px solid rgba(149,115,182,0.06);padding:32px 56px;background:rgba(149,115,182,0.015);">
+        <div style="font-size:14px;color:rgba(237,237,237,0.75);margin-bottom:16px;">I feel stuck</div>
+        <div style="font-size:14px;color:rgba(237,237,237,0.35);line-height:1.7;">You're not stuck. You're delaying until the outcome feels predictable. That's control disguised as patience.</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Warm Depth</h3>
+      <p>Slightly purple-shifted black (#0C0B10). Subtle radial glows. Softer corners (10px radius). Violet used in card backgrounds, not just lines. Feels more immersive, less editorial. Inspired by: Raycast, Arc browser, Loom.</p>
+    </div>
+  </div>
+
+  <!-- Direction C: Typographic Brutalism -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)" style="margin-bottom:40px;">
+    <div class="card-image" style="background:#0D0D0F;padding:0;overflow:hidden;">
+      <div style="padding:80px 56px;position:relative;">
+        <div style="position:relative;z-index:1;">
+          <div style="font-family:'Space Grotesk',system-ui;font-size:72px;font-weight:700;color:#EDEDED;letter-spacing:-3px;line-height:0.9;margin-bottom:32px;">SILENT<br>STRATEGIST</div>
+          <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:32px;">
+            <div style="font-size:12px;color:rgba(149,115,182,0.7);font-weight:600;text-transform:uppercase;letter-spacing:2px;">Risk Engine ↗</div>
+            <div style="flex:1;height:1px;background:rgba(255,255,255,0.06);"></div>
+          </div>
+          <div style="font-size:18px;color:rgba(237,237,237,0.4);line-height:1.6;max-width:480px;font-weight:300;">You delay action until variables feel controlled.<br>That's not patience — it's fear.</div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,0.06);">
+            <div style="padding:20px 20px 20px 0;border-right:1px solid rgba(255,255,255,0.06);">
+              <div style="font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(237,237,237,0.2);margin-bottom:10px;">01 — Strength</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.5);">Second-order thinking</div>
+            </div>
+            <div style="padding:20px 0 20px 20px;">
+              <div style="font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(237,237,237,0.2);margin-bottom:10px;">02 — Blind Spot</div>
+              <div style="font-size:13px;color:rgba(237,237,237,0.5);">Over-calculation paralysis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat preview -->
+      <div style="border-top:1px solid rgba(255,255,255,0.06);padding:32px 56px;">
+        <div style="display:flex;gap:16px;margin-bottom:16px;">
+          <div style="font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(237,237,237,0.2);white-space:nowrap;padding-top:4px;">YOU</div>
+          <div style="font-size:15px;color:rgba(237,237,237,0.8);letter-spacing:-0.2px;">I feel stuck</div>
+        </div>
+        <div style="display:flex;gap:16px;">
+          <div style="font-size:10px;text-transform:uppercase;letter-spacing:2px;color:rgba(149,115,182,0.4);white-space:nowrap;padding-top:4px;">SS</div>
+          <div style="font-size:15px;color:rgba(237,237,237,0.35);line-height:1.7;letter-spacing:-0.1px;">You're not stuck. You're delaying until the outcome feels predictable. That's control disguised as patience.</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Typographic Brutalism</h3>
+      <p>Oversized uppercase type for names. Grid lines as dividers. Numbered labels (01, 02). Chat uses speaker labels (YOU / SS) instead of visual separation. Raw, confrontational, editorial magazine feel. Inspired by: Bloomberg Terminal, SSENSE, Virgil Abloh's design language.</p>
+    </div>
+  </div>
+
+</div>
