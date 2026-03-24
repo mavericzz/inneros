@@ -79,7 +79,7 @@ export function ConflictView() {
                 key={p.archetypeId}
                 archetypeId={p.archetypeId}
                 response={p.response}
-                critique={'critique' in p ? p.critique : undefined}
+                critique={'critique' in p ? (p as { critique: string }).critique : undefined}
               />
             ))
           )}
