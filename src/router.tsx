@@ -1,11 +1,5 @@
 import { createBrowserRouter } from 'react-router-dom'
-
-const LandingPage = () => (
-  <div style={{ padding: '2rem', textAlign: 'center' }}>
-    <h1>InnerOS</h1>
-    <p>Know Your Cognitive Identity</p>
-  </div>
-)
+import { LandingPage } from './components/Landing/LandingPage'
 
 const TestPage = () => (
   <div style={{ padding: '2rem' }}>
