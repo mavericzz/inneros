@@ -1,13 +1,7 @@
 import { createBrowserRouter } from 'react-router-dom'
 import { LandingPage } from './components/Landing/LandingPage'
 import { TestFlow } from './components/TestFlow/TestFlow'
-
-const ResultPage = () => (
-  <div style={{ padding: '2rem' }}>
-    <h1>Your Results</h1>
-    <p>Result breakdown — coming soon.</p>
-  </div>
-)
+import { ArchetypeResult } from './components/Result/ArchetypeResult'
 
 const ChatPage = () => (
   <div style={{ padding: '2rem' }}>
@@ -34,7 +28,7 @@ export const router = createBrowserRouter([
   },
   {
     path: '/result',
-    element: <ResultPage />,
+    element: <ArchetypeResult />,
   },
   {
     path: '/chat',
